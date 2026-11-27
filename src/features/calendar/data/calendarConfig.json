@@ -1,0 +1,128 @@
+{
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "weekdays": [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ],
+  "modes": [
+    {
+      "value": "month",
+      "label": "Single month",
+      "detail": "One A4 page"
+    },
+    {
+      "value": "year-pages",
+      "label": "Full year",
+      "detail": "12 monthly pages"
+    },
+    {
+      "value": "year-overview",
+      "label": "Year overview",
+      "detail": "One compact page"
+    }
+  ],
+  "weekStarts": [
+    {
+      "value": "sunday",
+      "label": "Sunday"
+    },
+    {
+      "value": "monday",
+      "label": "Monday"
+    }
+  ],
+  "orientations": [
+    {
+      "value": "portrait",
+      "label": "Portrait"
+    },
+    {
+      "value": "landscape",
+      "label": "Landscape"
+    }
+  ],
+  "themes": [
+    {
+      "value": "minimal",
+      "label": "Minimal"
+    },
+    {
+      "value": "classic",
+      "label": "Classic"
+    },
+    {
+      "value": "accent",
+      "label": "Color accent"
+    }
+  ],
+  "defaults": {
+    "mode": "month",
+    "orientation": "landscape",
+    "weekStartsOn": "sunday",
+    "theme": "accent",
+    "highlightSundays": true,
+    "highlightSaturdays": false,
+    "highlightToday": true,
+    "showGrid": true,
+    "showFooter": true,
+    "showNotes": false,
+    "typeScale": 100
+  },
+  "pageSizes": {
+    "portrait": {
+      "width": 595.28,
+      "height": 841.89
+    },
+    "landscape": {
+      "width": 841.89,
+      "height": 595.28
+    }
+  },
+  "themesById": {
+    "minimal": {
+      "ink": "#202A36",
+      "muted": "#788492",
+      "line": "#E5E9EE",
+      "accent": "#B53A3A",
+      "saturday": "#647B9B",
+      "header": "#F5F7F9",
+      "headerInk": "#202A36"
+    },
+    "classic": {
+      "ink": "#263242",
+      "muted": "#647184",
+      "line": "#CBD3DD",
+      "accent": "#A53636",
+      "saturday": "#607D9C",
+      "header": "#EDF1F5",
+      "headerInk": "#263242"
+    },
+    "accent": {
+      "ink": "#163B59",
+      "muted": "#567188",
+      "line": "#D3E0E8",
+      "accent": "#A33E3E",
+      "saturday": "#3D7895",
+      "header": "#E6F2F7",
+      "headerInk": "#163B59"
+    }
+  }
+}
