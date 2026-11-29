@@ -39,10 +39,10 @@ function MiniTable({ title, size, slots, strategy, highlightSlot, accent }) {
               <div
                 key={slot}
                 className={`flex items-center gap-2 px-2 py-1.5 rounded-lg border text-xs ${isActive
-                    ? accent === "new"
-                      ? "bg-[#dcf5e3] border-[#16a34a]"
-                      : "bg-[#eef3ff] border-brand"
-                    : "bg-surface border-line/80"
+                  ? accent === "new"
+                    ? "bg-[#dcf5e3] border-[#16a34a]"
+                    : "bg-[#eef3ff] border-brand"
+                  : "bg-surface border-line/80"
                   }`}
               >
                 <span className="font-mono text-[11px] font-bold text-[#6b7684] w-6">
@@ -77,12 +77,12 @@ function MiniTable({ title, size, slots, strategy, highlightSlot, accent }) {
               <div
                 key={slot}
                 className={`rounded-lg border p-2 min-h-[52px] flex flex-col justify-between transition-colors ${isActive
-                    ? accent === "new"
-                      ? "bg-[#dcf5e3] border-[#16a34a]"
-                      : "bg-[#eef3ff] border-brand"
-                    : occupied
-                      ? "bg-white border-[#cbd5e1]"
-                      : "bg-surface border-line/80"
+                  ? accent === "new"
+                    ? "bg-[#dcf5e3] border-[#16a34a]"
+                    : "bg-[#eef3ff] border-brand"
+                  : occupied
+                    ? "bg-white border-[#cbd5e1]"
+                    : "bg-surface border-line/80"
                   }`}
               >
                 <span className="font-mono text-[9px] text-[#8b96a2]">
@@ -314,10 +314,10 @@ export default function RehashingView() {
           <div className="relative h-3 rounded-full bg-white border border-line overflow-hidden">
             <div
               className={`h-full transition-all duration-300 ${loadFactor > threshold
-                  ? "bg-[#dc2626]"
-                  : loadFactor >= threshold * 0.8
-                    ? "bg-[#d97706]"
-                    : "bg-[#16a34a]"
+                ? "bg-[#dc2626]"
+                : loadFactor >= threshold * 0.8
+                  ? "bg-[#d97706]"
+                  : "bg-[#16a34a]"
                 }`}
               style={{ width: `${fillPercent}%` }}
             />
