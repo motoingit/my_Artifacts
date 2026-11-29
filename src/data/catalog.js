@@ -3,19 +3,28 @@ export const subjects = [
     id: "dsa",
     title: "Data Structures & Algorithms",
     short: "DSA",
-    icon: "⌘",
+    tone: "blue",
     description:
-      "Explore tree structures and algorithm behavior through visual walkthroughs.",
-    groups: [{ name: "Trees", items: ["avl"] }],
+      "Explore tree structures, hashing, and algorithm behavior through visual walkthroughs.",
+    items: ["avl", "hashing"],
   },
   {
     id: "networks",
     title: "Computer Networks",
-    short: "Networks",
-    icon: "◎",
+    short: "CN",
+    tone: "teal",
     description:
       "Explore network addressing and subnet calculations interactively.",
-    groups: [{ name: "Network fundamentals", items: ["subnetting"] }],
+    items: ["subnetting"],
+  },
+  {
+    id: "utilities",
+    title: "Utilities",
+    short: "Utilities",
+    tone: "violet",
+    description:
+      "Make a clean monthly or full-year calendar ready for your wall.",
+    items: ["calendar"],
   },
 ];
 
@@ -24,14 +33,39 @@ export const practicals = [
     id: "avl",
     title: "AVL Tree Rotations",
     subject: "dsa",
-    category: "Trees",
+    category: "DSA",
     description:
       "Watch LL, RR, LR, and RL rotations step by step as an insertion restores balance.",
     keywords: ["avl", "tree", "rotation", "balance", "bst", "data structure"],
     path: "/visualizations/avl",
-    legacy: "/legacy/dsa/index.html",
     featured: true,
     added: "Original practical",
+  },
+  {
+    id: "hashing",
+    title: "Hashing, Collisions & Rehashing",
+    subject: "dsa",
+    category: "DSA",
+    description:
+      "Compare hash functions, trace collision probing strategies, and step through dynamic rehashing.",
+    keywords: [
+      "hash",
+      "hashing",
+      "division",
+      "multiplication",
+      "mid-square",
+      "folding",
+      "polynomial",
+      "collision",
+      "chaining",
+      "linear probing",
+      "quadratic probing",
+      "double hashing",
+      "rehash",
+      "load factor",
+    ],
+    path: "/visualizations/hashing",
+    featured: true,
   },
   {
     id: "subnetting",
@@ -42,7 +76,6 @@ export const practicals = [
       "Change a CIDR prefix and explore address ranges, masks, borrowed bits, and usable hosts.",
     keywords: ["ip", "ipv4", "cidr", "subnet", "mask", "network"],
     path: "/visualizations/subnetting",
-    legacy: "/legacy/subnetting/index.html",
     featured: true,
     added: "Original practical",
   },
@@ -59,6 +92,21 @@ export const practicals = [
   },
 ];
 
+const SUBJECT_BADGE_CLASSES = {
+  blue: "bg-[#edf2ff] text-[#4266bc]",
+  teal: "bg-[#edf6f4] text-[#428474]",
+  violet: "bg-[#f5f1ff] text-[#7962ba]",
+};
+
 export const subjectFor = (id) => subjects.find((subject) => subject.id === id);
+
 export const practicalFor = (id) =>
   practicals.find((practical) => practical.id === id);
+
+export const subjectBadgeClassFor = (tone) =>
+  SUBJECT_BADGE_CLASSES[tone] ?? SUBJECT_BADGE_CLASSES.blue;
+
+export const subjectPracticalCount = (subject) => subject.items.length;
+
+export const subjectItems = (subject) =>
+  subject.items.map((id) => practicalFor(id)).filter(Boolean);
