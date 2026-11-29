@@ -48,7 +48,7 @@ Add a `{ name, items }` entry under the matching subject's `groups` in `src/data
 
 ## Deployment
 
-The Vite base path is configured in `.env` (`BASE_DIR="/my_Visuals"`) and loaded in `vite.config.js` with a `/my_Visuals` fallback. The workflow at `.github/workflows/deploy.yml` builds and deploys `dist` to GitHub Pages on pushes to `main` and on manual dispatch. In the repository settings, set Pages' build and deployment source to **GitHub Actions**.
+The Vite base path is configured in `.env` (`BASE_DIR="/my_Artifacts"`) and loaded in `vite.config.js` with automatic `GITHUB_REPOSITORY` detection in CI and a `/my_Artifacts` fallback. The workflow at `.github/workflows/deploy.yml` builds and deploys `dist` to GitHub Pages on pushes to `main` and on manual dispatch. In the repository settings, set Pages' build and deployment source to **GitHub Actions**.
 
 ## Notes
 

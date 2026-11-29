@@ -153,7 +153,7 @@ export default function Home({ onSearch }) {
         <BrandLink size="sm" className="w-full sm:w-auto sm:mr-auto" />
         <span>Built for learning, one visualization at a time.</span>
         <a
-          href="https://github.com/motoingit/my_Visuals"
+          href="https://github.com/motoingit/my_Artifacts"
           target="_blank"
           rel="noreferrer"
           className="inline-flex items-center gap-0.5 text-[#596a82] hover:underline"
